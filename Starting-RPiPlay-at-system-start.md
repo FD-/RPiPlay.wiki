@@ -9,7 +9,7 @@ Add this to the end:
 ```
 # within an SSH-session, ${SSH_TTY} will be set
 if [ "x${SSH_TTY}" = "x" ]; then
-  /home/pi/rpiplay
+  /home/pi/rpiplay # Or wherever the rpiplay binary is located
 fi
 ```
 
