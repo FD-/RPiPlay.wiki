@@ -12,3 +12,5 @@ if [ "x${SSH_TTY}" = "x" ]; then
   /home/pi/rpiplay
 fi
 ```
+
+In case you want to stop RPiPlay, all you have to do is then to connect a keyboard to your Pi and press Ctrl + C.
